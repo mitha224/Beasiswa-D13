@@ -1,0 +1,17 @@
+rank,nim,name,gpa,income,score,status,reasons
+1,2271050004,Dimas Prakoso,3.45,1500000,73.54,Direkomendasikan,
+2,2271050006,Fajar Nugraha,3.10,1200000,69.92,Direkomendasikan,
+3,2271050011,Kartika Sari,3.20,1800000,66.67,Direkomendasikan,
+4,2271050013,Maya Anggraini,3.20,1800000,66.67,Direkomendasikan,
+5,2271050002,Budi Santoso,3.75,2000000,65.96,Cadangan,
+6,2271050009,Intan Maharani,3.80,2500000,56.00,Cadangan,
+7,2271050016,Putri Ayu,3.40,2800000,52.50,Tidak Lolos,
+8,2271050001,Aulia Rahmawati,3.92,3500000,48.23,Tidak Lolos,
+9,2271050007,Gita Permata,3.30,3000000,44.42,Tidak Lolos,
+0,2271050003,Citra Lestari,3.60,6500000,0.00,Tidak Layak,Penghasilan orang tua Rp6500000 melebihi batas Rp4000000; Dokumen SKTM belum diunggah
+0,2271050005,Eka Putri,3.88,7500000,0.00,Tidak Layak,Penghasilan orang tua Rp7500000 melebihi batas Rp4000000; Dokumen SKTM belum diunggah
+0,2271050008,Hendra Wijaya,3.70,9000000,0.00,Tidak Layak,Penghasilan orang tua Rp9000000 melebihi batas Rp4000000; Dokumen SKTM belum diunggah
+0,2271050010,Joko Susilo,3.20,3900000,0.00,Tidak Layak,Dokumen KTM belum diverifikasi; Dokumen TRANSKRIP belum diverifikasi; Dokumen SKTM belum diverifikasi
+0,2271050012,Lukman Hakim,2.60,1000000,0.00,Tidak Layak,IPK 2.60 di bawah minimum 2.75
+0,2271050014,Nanda Pratama,3.55,4500000,0.00,Tidak Layak,Penghasilan orang tua Rp4500000 melebihi batas Rp4000000
+0,2271050015,Oki Firmansyah,3.00,2200000,0.00,Tidak Layak,Dokumen SKTM belum diunggah

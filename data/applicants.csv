@@ -1,0 +1,17 @@
+id,name,email,nim,major,semester,gpa,income,org,achievements,documents
+P001,Aulia Rahmawati,aulia1@student.unsil.ac.id,2271050001,Informatika,5,3.92,3500000,2,Juara 1 Hackathon~NASIONAL|Lomba Web~PROVINSI,KTM:1|TRANSKRIP:1|SKTM:1
+P002,Budi Santoso,budi2@student.unsil.ac.id,2271050002,Informatika,5,3.75,2000000,1,Juara 2 LKTI~PROVINSI,KTM:1|TRANSKRIP:1|SKTM:1
+P003,Citra Lestari,citra3@student.unsil.ac.id,2271050003,Sistem Informasi,3,3.60,6500000,3,Finalis ICPC~NASIONAL|Lomba Poster~KOTA,KTM:1|TRANSKRIP:1
+P004,Dimas Prakoso,dimas4@student.unsil.ac.id,2271050004,Informatika,7,3.45,1500000,2,Juara 3 Futsal~KOTA,KTM:1|TRANSKRIP:1|SKTM:1
+P005,Eka Putri,eka5@student.unsil.ac.id,2271050005,Teknik Elektro,5,3.88,7500000,4,Gold Medal Robotik~INTERNASIONAL,KTM:1|TRANSKRIP:1
+P006,Fajar Nugraha,fajar6@student.unsil.ac.id,2271050006,Informatika,3,3.10,1200000,0,,KTM:1|TRANSKRIP:1|SKTM:1
+P007,Gita Permata,gita7@student.unsil.ac.id,2271050007,Teknik Sipil,5,3.30,3000000,1,Juara Harapan~SEKOLAH,KTM:1|TRANSKRIP:1|SKTM:1
+P008,Hendra Wijaya,hendra8@student.unsil.ac.id,2271050008,Informatika,5,3.70,9000000,2,Juara 1 Debat~PROVINSI,KTM:1|TRANSKRIP:1
+P009,Intan Maharani,intan9@student.unsil.ac.id,2271050009,Sistem Informasi,1,3.80,2500000,1,,KTM:1|TRANSKRIP:1|SKTM:1
+P010,Joko Susilo,joko10@student.unsil.ac.id,2271050010,Teknik Mesin,5,3.20,3900000,3,Juara 2 Karya Tulis~KOTA,KTM:0|TRANSKRIP:0|SKTM:0
+P011,Kartika Sari,kartika11@student.unsil.ac.id,2271050011,Informatika,5,3.20,1800000,2,Juara 1 Pidato~KOTA,KTM:1|TRANSKRIP:1|SKTM:1
+P012,Lukman Hakim,lukman12@student.unsil.ac.id,2271050012,Teknik Sipil,7,2.60,1000000,1,,KTM:1|TRANSKRIP:1|SKTM:1
+P013,Maya Anggraini,maya13@student.unsil.ac.id,2271050013,Informatika,5,3.20,1800000,2,Juara 1 Pidato~KOTA,KTM:1|TRANSKRIP:1|SKTM:1
+P014,Nanda Pratama,nanda14@student.unsil.ac.id,2271050014,Teknik Elektro,3,3.55,4500000,1,Peserta PIMNAS~NASIONAL,KTM:1|TRANSKRIP:1|SKTM:1
+P015,Oki Firmansyah,oki15@student.unsil.ac.id,2271050015,Teknik Mesin,5,3.00,2200000,1,,KTM:1|TRANSKRIP:1
+P016,Putri Ayu,putri16@student.unsil.ac.id,2271050016,Sistem Informasi,5,3.40,2800000,2,Juara 2 UI/UX~PROVINSI,KTM:1|TRANSKRIP:1|SKTM:1
