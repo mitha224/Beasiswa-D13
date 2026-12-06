@@ -190,7 +190,32 @@ public class AllTests {
             double sec = (System.nanoTime() - t0) / 1e9;
             check(sec < 2.0, "terlalu lambat: " + sec + " detik");
         });
+        test("TC-21", "Bobot default kedua jenis beasiswa sesuai konfigurasi", () -> {
+            Scholarship akademik = new AcademicExcellenceScholarship("A", "Akademik", 10);
+            Scholarship kurangMampu = new NeedBasedScholarship("B", "Kurang Mampu", 10);
 
+            List<Criterion> kriteriaAkademik = akademik.getCriteria();
+            List<Criterion> kriteriaKurangMampu = kurangMampu.getCriteria();
+
+            check(kriteriaAkademik.size() == 4, "kriteria beasiswa akademik harus 4");
+            check(kriteriaKurangMampu.size() == 4, "kriteria beasiswa kurang mampu harus 4");
+
+            near(50, kriteriaAkademik.get(0).getWeight());
+            near(30, kriteriaAkademik.get(1).getWeight());
+            near(10, kriteriaAkademik.get(2).getWeight());
+            near(10, kriteriaAkademik.get(3).getWeight());
+
+            near(50, kriteriaKurangMampu.get(0).getWeight());
+            near(30, kriteriaKurangMampu.get(1).getWeight());
+            near(10, kriteriaKurangMampu.get(2).getWeight());
+            near(10, kriteriaKurangMampu.get(3).getWeight());
+
+            near(100, akademik.totalWeight());
+            near(100, kurangMampu.totalWeight());
+
+            check(akademik.getWaitlistSize() == 2, "cadangan akademik harus 20%");
+            check(kurangMampu.getWaitlistSize() == 3, "cadangan kurang mampu harus 30%");
+        });
         System.out.println("---- " + passed + " lulus, " + failed + " gagal, total " + (passed + failed));
         System.exit(failed == 0 ? 0 : 1);
     }
